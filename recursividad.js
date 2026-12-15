@@ -48,7 +48,7 @@ const caja = {
 console.log(buscarLlaveIterativo(caja));
 console.log(buscarLlaveRecursivo(caja));
 
-/*  NOTAS - V1
+/*  NOTAS
     
     NOTA 1: Una función recursiva es una función la cual se llama a si misma
             dentro de su propio cuerpo.
@@ -62,4 +62,9 @@ console.log(buscarLlaveRecursivo(caja));
 
             Aunque hay funciones recursivas que pueden llegar a tener  más de
             un "caso base" y más de un "caso recursivo", como "Fibonacci".
+    
+    NOTA 3: La recursividad se usa cuando ayuda a expresar la solución de forma
+            más clara. No ofrece una mejora de rendimiento al utilizarla, al
+            contrario, puede llegar a ser más lenta y consumir más memoria que 
+            un bucle tradicional, por la pila de llamadas (call stack). 
 */
